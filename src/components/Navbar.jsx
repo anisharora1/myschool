@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
-import logo from '../assets/schoollogo.jpg'
+
 import { HiMenu, HiX } from 'react-icons/hi'
 
 const Navbar = () => {
@@ -30,7 +30,7 @@ const Navbar = () => {
     <div className='fixed top-0 right-0 left-0 w-full h-16 md:h-20 bg-[#036370] shadow-xl/30 flex items-center z-50'>
         <div className='flex justify-between w-full px-4 md:px-6 lg:px-20 items-center'>
             <div className=''>
-                <img src={logo} alt="School Logo" height={50} width={50} className='md:h-[70px] md:w-[70px] cursor-pointer rounded-full shadow-xl/30' />
+                <img src="/schoollogo.jpg" alt="School Logo" height={50} width={50} className='md:h-[70px] md:w-[70px] cursor-pointer rounded-full shadow-xl/30' />
             </div>
             
             {/* Desktop Menu */}

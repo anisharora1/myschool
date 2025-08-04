@@ -1,8 +1,4 @@
 import React from 'react'
-import image1 from "@/assets/image1.png"
-import image2 from "@/assets/image2.png"
-import image3 from "@/assets/image3.png"
-import image4 from "@/assets/image4.png"
 import { FaUsers } from "react-icons/fa";
 
 const HeroCard = () => {
@@ -13,22 +9,22 @@ const HeroCard = () => {
       <div className="grid grid-cols-2 gap-2 sm:gap-4 md:gap-5 lg:gap-6 xl:gap-8">
         {/* Top Left - Square */}
         <div className="w-32 h-32 sm:w-44 sm:h-44 md:w-48 md:h-48 lg:w-52 lg:h-52 xl:w-56 xl:h-56 2xl:w-60 2xl:h-60 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300" 
-             style={{ backgroundImage: `url(${image1})` }}>
+             style={{ backgroundImage: `url(/image1.png)` }}>
         </div>
         
         {/* Top Right - Rectangle */}
         <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300" 
-             style={{ backgroundImage: `url(${image2})` }}>
+             style={{ backgroundImage: `url(/image2.png)` }}>
         </div>
         
         {/* Bottom Left - Rectangle */}
         <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300" 
-             style={{ backgroundImage: `url(${image3})` }}>
+             style={{ backgroundImage: `url(/image3.png)` }}>
         </div>
         
         {/* Bottom Right - Rectangle */}
         <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300" 
-             style={{ backgroundImage: `url(${image4})` }}>
+             style={{ backgroundImage: `url(/image4.png)` }}>
         </div>
       </div>
 

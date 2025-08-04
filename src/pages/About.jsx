@@ -1,8 +1,6 @@
 import React from 'react'
 import { IoCallSharp } from "react-icons/io5";
 import { GrContact } from "react-icons/gr";
-import image9 from "@/assets/image9.png"
-import image10 from "@/assets/image10.png"
 import { LuCalendarDays } from "react-icons/lu";
 import { LuMedal } from "react-icons/lu";
 import { FaUsers } from "react-icons/fa";
@@ -21,7 +19,7 @@ const About = () => {
                         {/* Top Card (First Image) */}
                         <div className="absolute top-0 left-0 w-full h-full rounded-2xl overflow-hidden shadow-lg z-10">
                             <img
-                                src={image9}
+                                src="/image9.png"
                                 alt="Student 1"
                                 className="w-full h-full object-cover"
                             />
@@ -30,7 +28,7 @@ const About = () => {
                         {/* Bottom Card (Second Image) */}
                         <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 lg:bottom-[-84px] lg:right-[-94px] w-32 h-24 md:w-40 md:h-32 lg:w-[429px] lg:h-[309px] rounded-2xl overflow-hidden border-4 border-dashed border-white shadow-md z-20">
                             <img
-                                src={image10}
+                                src="/image10.png"
                                 alt="Student 2"
                                 className="w-full h-full object-cover"
                             />

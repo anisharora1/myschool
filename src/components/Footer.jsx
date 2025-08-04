@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import Logo from '../assets/schoollogo.jpg'
+
 import { FaFacebook, FaInstagram, FaPinterest, FaTwitterSquare } from 'react-icons/fa'
 
 const Footer = () => {
@@ -11,12 +11,12 @@ const Footer = () => {
           {/* School Info */}
           <div className='md:col-span-2 lg:col-span-1'>
             <Link to='/' className='flex gap-3 items-center mb-4'>
-              <img src={Logo} alt="School Logo" className='invert w-10 h-10 md:w-12 md:h-12 rounded-2xl'/>
+              <img src="/schoollogo.jpg" alt="School Logo" className='invert w-10 h-10 md:w-12 md:h-12 rounded-2xl'/>
               <h1 className='text-xl md:text-2xl lg:text-3xl font-bold'>MY School Benipatti</h1>
             </Link>
             <p className='mt-2 text-sm md:text-base leading-relaxed'>We offer high quality Daycare Services for your kids, contact us or visit us today for more information</p>
             <div className='mt-4 space-y-1'>
-              <p className='text-sm'>Sansar Pokhar, Benipatti, Madhubani</p>
+              <p className='text-sm'>Sanshar Pokhar, Benipatti, Bihar</p>
               <p className='text-sm'>Email: support@blog.com</p>
               <p className='text-sm'>Phone: (+91) 7079606060</p>
             </div>

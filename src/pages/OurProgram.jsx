@@ -1,7 +1,4 @@
 import React from 'react'
-import image6 from "@/assets/image6.png"
-import image7 from "@/assets/image7.png"
-import image8 from "@/assets/image8.png"
 
 const About = () => {
     return (
@@ -17,7 +14,7 @@ const About = () => {
             <div className='flex flex-col md:flex-row w-full gap-6 md:gap-8 lg:gap-10 justify-center items-center'>
                 <div className="flex flex-col bg-white shadow-lg border border-slate-200 rounded-lg w-full max-w-sm md:max-w-md lg:max-w-96">
                     <div className="m-2 md:m-3 overflow-hidden rounded-md h-48 md:h-64 lg:h-80 flex justify-center items-center">
-                        <img className="w-full h-full object-cover" src={image6} alt="Preschool program" />
+                        <img className="w-full h-full object-cover" src="/image6.png" alt="Preschool program" />
                     </div>
                     <div className="p-4 md:p-6 text-center">
                         <h4 className="mb-2 text-lg md:text-xl font-semibold text-slate-800">
@@ -27,7 +24,7 @@ const About = () => {
                 </div>
                 <div className="flex flex-col bg-white shadow-lg border border-slate-200 rounded-lg w-full max-w-sm md:max-w-md lg:max-w-96">
                     <div className="m-2 md:m-3 overflow-hidden rounded-md h-48 md:h-64 lg:h-80 flex justify-center items-center">
-                        <img className="w-full h-full object-cover" src={image7} alt="Preschool program" />
+                        <img className="w-full h-full object-cover" src="/image7.png" alt="Preschool program" />
                     </div>
                     <div className="p-4 md:p-6 text-center">
                         <h4 className="mb-2 text-lg md:text-xl font-semibold text-slate-800">
@@ -37,7 +34,7 @@ const About = () => {
                 </div>
                 <div className="flex flex-col bg-white shadow-lg border border-slate-200 rounded-lg w-full max-w-sm md:max-w-md lg:max-w-96">
                     <div className="m-2 md:m-3 overflow-hidden rounded-md h-48 md:h-64 lg:h-80 flex justify-center items-center">
-                        <img className="w-full h-full object-cover" src={image8} alt="Preschool program" />
+                        <img className="w-full h-full object-cover" src="/image8.png" alt="Preschool program" />
                     </div>
                     <div className="p-4 md:p-6 text-center">
                         <h4 className="mb-2 text-lg md:text-xl font-semibold text-slate-800">
