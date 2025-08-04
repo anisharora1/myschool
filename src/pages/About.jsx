@@ -1,8 +1,8 @@
 import React from 'react'
 import { IoCallSharp } from "react-icons/io5";
 import { GrContact } from "react-icons/gr";
-import image9 from "../assets/image9.png"
-import image10 from "../assets/image10.png"
+import image9 from "@/assets/image9.png"
+import image10 from "@/assets/image10.png"
 import { LuCalendarDays } from "react-icons/lu";
 import { LuMedal } from "react-icons/lu";
 import { FaUsers } from "react-icons/fa";
@@ -49,7 +49,7 @@ const About = () => {
                         <button className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-red-600 transition-colors duration-300 cursor-pointer'>
                             <span className='mr-2'><GrContact className='text-lg md:text-xl' /></span>Contact us
                         </button>
-                        <a href="tel:+917079606060" className='bg-[#3ce742] w-full sm:w-[183px] h-[50px] md:h-[60px] rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-green-600 transition-colors duration-300 cursor-pointer inline-block'>
+                        <a href="tel:+917079606060" className='bg-[#3ce742] w-full sm:w-[183px] h-[50px] md:h-[60px] rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-green-600 transition-colors duration-300 cursor-pointer text-cemter inline-block'>
                            <span className='mr-2'><IoCallSharp className='text-lg md:text-xl' /></span> Call us
                         </a>
                     </div>

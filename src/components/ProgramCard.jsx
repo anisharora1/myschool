@@ -1,5 +1,5 @@
 import React from 'react'
-import image6 from "../assets/image6.png"
+import image6 from "@/assets/image6.png"
 
 const ProgramCard = () => {
   return (

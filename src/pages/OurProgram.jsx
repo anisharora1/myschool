@@ -1,7 +1,7 @@
 import React from 'react'
-import image6 from "../assets/image6.png"
-import image7 from "../assets/image7.png"
-import image8 from "../assets/image8.png"
+import image6 from "@/assets/image6.png"
+import image7 from "@/assets/image7.png"
+import image8 from "@/assets/image8.png"
 
 const About = () => {
     return (
