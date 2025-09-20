@@ -46,7 +46,7 @@ const Navbar = () => {
                         <Link to="/#about" onClick={() => handleLinkClick('about')} className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg lg:text-2xl hover:text-yellow-300 transition-colors'>About</Link>
                     </li>
                     <li>
-                        <Link to="/#values" onClick={() => handleLinkClick('values')} className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg lg:text-2xl hover:text-yellow-300 transition-colors'>Gallery</Link>
+                        <Link to="/#gallery" onClick={() => handleLinkClick('gallery')} className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg lg:text-2xl hover:text-yellow-300 transition-colors'>Gallery</Link>
                     </li>
                 </ul>
             </div>
@@ -78,7 +78,7 @@ const Navbar = () => {
                         <Link to="/#about" onClick={() => handleLinkClick('about')} className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg hover:text-yellow-300 transition-colors'>About</Link>
                     </li>
                     <li>
-                        <Link to="/#values" onClick={() => handleLinkClick('values')} className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg hover:text-yellow-300 transition-colors'>Gallery</Link>
+                        <Link to="/#gallery" onClick={() => handleLinkClick('gallery')} className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg hover:text-yellow-300 transition-colors'>Gallery</Link>
                     </li>
                     <li className='mt-4'>
                         <a href="tel:+917079606060" className='cursor-pointer font-medium tracking-[0.5px] text-white text-lg bg-[#036370] p-3 rounded-2xl border-2 border-white hover:bg-white hover:text-[#036370] transition-all duration-300 inline-block'>Contact us</a>

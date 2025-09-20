@@ -47,15 +47,15 @@ const About = () => {
                         <button className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-red-600 transition-colors duration-300 cursor-pointer'>
                             <span className='mr-2'><GrContact className='text-lg md:text-xl' /></span>Contact us
                         </button>
-                        <a href="tel:+917079606060" className='bg-[#3ce742] w-full sm:w-[183px] h-[50px] md:h-[60px] rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-green-600 transition-colors duration-300 cursor-pointer text-cemter inline-block'>
+                        <a href="tel:+917079606060" className='bg-[#3ce742] w-full sm:w-[183px] flex h-[50px] md:h-[60px] rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-green-600 transition-colors duration-300 cursor-pointer text-cemter'>
                            <span className='mr-2'><IoCallSharp className='text-lg md:text-xl' /></span> Call us
                         </a>
                     </div>
                 </div>
             </div>
             
-            <div className='w-full flex flex-col sm:flex-row gap-6 md:gap-8 lg:gap-10 justify-center lg:justify-evenly items-center py-8 md:py-12'>
-                <div className='flex items-center gap-3 md:gap-4'>
+            <div className='w-full grid grid-cols-2 lg:flex gap-6 md:gap-8 lg:gap-10 justify-center lg:justify-evenly items-center py-8 md:py-12'>
+                <div className='flex items-center gap-3 md:gap-4 justify-center lg:justify-start'>
                     <span className='text-[#4583DA]'>
                         <LuCalendarDays className='w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9'/>
                     </span>
@@ -64,7 +64,7 @@ const About = () => {
                         <h3 className='text-[#323232] text-sm md:text-base lg:text-lg'>Years Experience</h3>
                     </div>
                 </div>
-                <div className='flex items-center gap-3 md:gap-4'>
+                <div className='flex items-center gap-3 md:gap-4 justify-center lg:justify-start'>
                     <span className='text-[#4583DA]'>
                         <LuMedal className='w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9'/>
                     </span>
@@ -73,7 +73,7 @@ const About = () => {
                         <h3 className='text-[#323232] text-sm md:text-base lg:text-lg'>Total Achievment</h3>
                     </div>
                 </div>
-                <div className='flex items-center gap-3 md:gap-4'>
+                <div className='flex items-center gap-3 md:gap-4 justify-center lg:justify-start'>
                     <span className='text-[#4583DA]'>
                         <FaUsers className='w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9'/>
                     </span>
@@ -82,7 +82,7 @@ const About = () => {
                         <h3 className='text-[#323232] text-sm md:text-base lg:text-lg'>Happy Students</h3>
                     </div>
                 </div>
-                <div className='flex items-center gap-3 md:gap-4'>
+                <div className='flex items-center gap-3 md:gap-4 justify-center lg:justify-start'>
                     <span className='text-[#4583DA]'>
                         <MdOutlineReviews className='w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9'/>
                     </span>
