@@ -10,7 +10,7 @@ const About = () => {
     return (
         <div id="about" className='flex flex-col w-full px-4 md:px-8 py-12 md:py-16 space-y-8 md:space-y-12'>
             <div className='w-full text-center'>
-                <h1 className='font-bold text-3xl md:text-4xl lg:text-5xl drop-shadow-xl/50'>About Us</h1>
+                <h1 className='font-bold text-3xl md:text-4xl lg:text-5xl drop-shadow-xl/50'>About us</h1>
             </div>
             
             <div className='flex flex-col lg:flex-row w-full lg:justify-evenly gap-8 lg:gap-12 items-center'>
