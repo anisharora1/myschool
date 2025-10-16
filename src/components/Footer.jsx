@@ -5,7 +5,7 @@ import { FaFacebook, FaInstagram, FaPinterest, FaTwitterSquare } from 'react-ico
 
 const Footer = () => {
   return (
-    <footer className='bg-gray-800 text-gray-200 pt-6 pb-4 w-full items-center'>
+    <footer className='bg-[#0295A9] text-gray-200 pt-6 pb-4 w-full items-center'>
         <div className='flex md:flex-row flex-col justify-center md:justify-between p-4 md:p-8 items-center w-full '>
           {/* School Info */}
           <div className='w-full max-w-lg lg:max-w-none'>

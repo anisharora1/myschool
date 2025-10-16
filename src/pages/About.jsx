@@ -44,8 +44,8 @@ const About = () => {
                         <p className='text-gray-500 text-base md:text-lg lg:text-xl leading-relaxed drop-shadow-gray-500'>We offer high quality Daycare Services for your kids, contact us or visit us today for more information</p>
                     </div>
                     <div className='flex flex-col sm:flex-row gap-4 lg:pl-10'>
-                        <button className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-red-600 transition-colors duration-300 cursor-pointer'>
-                            <span className='mr-2'><GrContact className='text-lg md:text-xl' /></span>Contact us
+                        <button  className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-red-600 transition-colors duration-300 cursor-pointer'>
+                            <span  className='mr-2'><GrContact className='text-lg md:text-xl' /></span>Contact us
                         </button>
                         <a href="tel:+917079606060" className='bg-[#3ce742] w-full sm:w-[183px] flex h-[50px] md:h-[60px] rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-green-600 transition-colors duration-300 cursor-pointer text-cemter'>
                            <span className='mr-2'><IoCallSharp className='text-lg md:text-xl' /></span> Call us

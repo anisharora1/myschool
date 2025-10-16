@@ -9,6 +9,7 @@ import Footer from './components/Footer'
 import Gallery from './pages/Gallery'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { Testimonials } from './components/Testimonials'
+import ContactForm from './pages/ContactForm'
 
 const router = createBrowserRouter([
     {
@@ -23,6 +24,7 @@ const router = createBrowserRouter([
             <About />
             <Testimonials />
             <Gallery />
+            <ContactForm />
           </main>
           <Footer />
         </div>
