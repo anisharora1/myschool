@@ -71,7 +71,7 @@ const About = () => {
                         <LuCalendarDays className='w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9' />
                     </span>
                     <div>
-                        <h1 className='text-[#10C700] font-bold text-xl md:text-2xl lg:text-3xl font-sans'>6</h1>
+                        <h1 className='text-[#10C700] font-bold text-xl md:text-2xl lg:text-3xl font-sans'>4</h1>
                         <h3 className='text-[#323232] text-sm md:text-base lg:text-lg'>Years Experience</h3>
                     </div>
                 </div>
@@ -98,7 +98,7 @@ const About = () => {
                         <MdOutlineReviews className='w-6 h-6 md:w-8 md:h-8 lg:w-9 lg:h-9' />
                     </span>
                     <div>
-                        <h1 className='text-[#10C700] font-bold text-xl md:text-2xl lg:text-3xl font-sans'>1.2K+</h1>
+                        <h1 className='text-[#10C700] font-bold text-xl md:text-2xl lg:text-3xl font-sans'>1.1K+</h1>
                         <h3 className='text-[#323232] text-sm md:text-base lg:text-lg'>Positive Reviews</h3>
                     </div>
                 </div>

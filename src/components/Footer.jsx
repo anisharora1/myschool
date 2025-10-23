@@ -15,7 +15,7 @@ const Footer = () => {
             </Link>
             <p className='mt-2 text-sm md:text-base leading-relaxed'>We offer high quality Daycare Services for your kids, contact us or visit us today for more information</p>
             <div className='mt-4 space-y-1'>
-              <p className='text-sm'>Sanshar Pokhar, Benipatti, Bihar</p>
+              <p className='text-sm'>Sansari Pokhar, Benipatti, Bihar 847223</p>
               <p className='text-sm'>Email: support@blog.com</p>
               <p className='text-sm'>Phone: (+91) 7079606060</p>
             </div>

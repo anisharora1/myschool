@@ -37,12 +37,6 @@ body {
   overflow-x: hidden;
 }
 
-/* Better image handling */
-img {
-  max-width: 100%;
-  height: auto;
-}
-
 /* Improve card shadows on mobile */
 @media (max-width: 768px) {
   .shadow-lg {
