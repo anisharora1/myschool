@@ -6,11 +6,13 @@ import { LuMedal } from "react-icons/lu";
 import { FaUsers } from "react-icons/fa";
 import { MdOutlineReviews } from "react-icons/md";
 import { Link } from 'react-router-dom';
+import aboutusStud1 from '../assets/aboutusStud1.jpeg';
+import aboutusStud2 from '../assets/aboutusStud2.jpeg';
 
 const About = () => {
     const scrollToSection = (sectionId) => {
-        const element=document.getElementById(sectionId)
-        element.scrollIntoView({ 
+        const element = document.getElementById(sectionId)
+        element.scrollIntoView({
             behavior: 'smooth',
             block: 'start'
         })
@@ -30,8 +32,9 @@ const About = () => {
                         {/* Top Card (First Image) */}
                         <div className="absolute top-0 left-0 w-full h-full rounded-2xl overflow-hidden shadow-lg z-10">
                             <img
-                                src="/image9.png"
+                                src={aboutusStud1}
                                 alt="Student 1"
+                                loading="lazy"
                                 className="w-full h-full object-cover"
                             />
                         </div>
@@ -39,8 +42,9 @@ const About = () => {
                         {/* Bottom Card (Second Image) */}
                         <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 lg:bottom-[-84px] lg:right-[-94px] w-32 h-24 md:w-40 md:h-32 lg:w-[429px] lg:h-[309px] rounded-2xl overflow-hidden border-4 border-dashed border-white shadow-md z-20">
                             <img
-                                src="/image10.png"
+                                src={aboutusStud2}
                                 alt="Student 2"
+                                loading="lazy"
                                 className="w-full h-full object-cover"
                             />
                         </div>
@@ -55,7 +59,7 @@ const About = () => {
                         <p className='text-gray-500 text-base md:text-lg lg:text-xl leading-relaxed drop-shadow-gray-500'>We offer high quality Daycare Services for your kids, contact us or visit us today for more information</p>
                     </div>
                     <div className='flex flex-col sm:flex-row gap-4 lg:pl-10'>
-                        <Link to="#contact-form" onClick={()=>handleLinkClick('contact-form')}> <button className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-red-600 transition-colors duration-300 cursor-pointer'>
+                        <Link to="#contact-form" onClick={() => handleLinkClick('contact-form')}> <button className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-red-600 transition-colors duration-300 cursor-pointer'>
                             <span className='mr-2'><GrContact className='text-lg md:text-xl' /></span>Contact us
                         </button></Link>
                         <a href="tel:+917079606060" className='bg-[#3ce742] w-full sm:w-[183px] flex h-[50px] md:h-[60px] rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center drop-shadow-xl/20 hover:bg-green-600 transition-colors duration-300 cursor-pointer text-center'>

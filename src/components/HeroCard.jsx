@@ -1,5 +1,9 @@
 import React from 'react'
 import { FaUsers } from "react-icons/fa";
+import img1 from '../assets/myschoolstud1.jpeg';
+import img2 from '../assets/myschoolstud2.jpeg';
+import img3 from '../assets/myschoolstud3.jpeg';
+import img4 from '../assets/myschoolstud4.jpeg';
 
 const HeroCard = () => {
   const scrollToSection = (sectionId) => {
@@ -18,22 +22,22 @@ const HeroCard = () => {
       <div className="grid grid-cols-2 gap-2 sm:gap-4 md:gap-5 lg:gap-6 xl:gap-8">
         {/* Top Left - Square */}
         <div className="w-32 h-32 sm:w-44 sm:h-44 md:w-48 md:h-48 lg:w-52 lg:h-52 xl:w-56 xl:h-56 2xl:w-60 2xl:h-60 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(/image1.png)` }}>
+          style={{ backgroundImage: `url(${img3})` }}>
         </div>
 
         {/* Top Right - Rectangle */}
         <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(/image2.png)` }}>
+          style={{ backgroundImage: `url(${img2})` }}>
         </div>
 
         {/* Bottom Left - Rectangle */}
         <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(/image3.png)` }}>
+          style={{ backgroundImage: `url(${img1})` }}>
         </div>
 
         {/* Bottom Right - Rectangle */}
         <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(/image4.png)` }}>
+          style={{ backgroundImage: `url(${img4})` }}>
         </div>
       </div>
 
