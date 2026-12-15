@@ -1,58 +1,77 @@
-import React, { useState } from 'react'
+import React from 'react';
+import Section from '../components/Section';
+import SectionHeading from '../components/SectionHeading';
+import Button from '../components/Button';
+import { usePageMeta } from '../hooks/usePageMeta';
+import { site } from '../data/site';
 
-const Gallery = () => {
-    const [showAll, setShowAll] = useState(false)
+const galleryImages = [
+  { id: 1, thumb: '/gallery/thumbs/gallery-01.webp', full: '/gallery/gallery-01.webp', width: 400, height: 300, alt: 'MY SCHOOL Benipatti students and campus photo 1' },
+  { id: 2, thumb: '/gallery/thumbs/gallery-02.webp', full: '/gallery/gallery-02.webp', width: 400, height: 225, alt: 'MY SCHOOL Benipatti students and campus photo 2' },
+  { id: 3, thumb: '/gallery/thumbs/gallery-03.webp', full: '/gallery/gallery-03.webp', width: 400, height: 711, alt: 'MY SCHOOL Benipatti students and campus photo 3' },
+  { id: 4, thumb: '/gallery/thumbs/gallery-04.webp', full: '/gallery/gallery-04.webp', width: 400, height: 225, alt: 'MY SCHOOL Benipatti students and campus photo 4' },
+  { id: 5, thumb: '/gallery/thumbs/gallery-05.webp', full: '/gallery/gallery-05.webp', width: 400, height: 225, alt: 'MY SCHOOL Benipatti environmental activity photo 5' },
+  { id: 6, thumb: '/gallery/thumbs/gallery-06.webp', full: '/gallery/gallery-06.webp', width: 400, height: 225, alt: 'MY SCHOOL Benipatti students and campus photo 6' },
+  { id: 7, thumb: '/gallery/thumbs/gallery-07.webp', full: '/gallery/gallery-07.webp', width: 400, height: 225, alt: 'MY SCHOOL Benipatti students and campus photo 7' },
+  { id: 8, thumb: '/gallery/thumbs/gallery-08.webp', full: '/gallery/gallery-08.webp', width: 400, height: 267, alt: 'MY SCHOOL Benipatti students and campus photo 8' },
+  { id: 9, thumb: '/gallery/thumbs/gallery-09.webp', full: '/gallery/gallery-09.webp', width: 400, height: 225, alt: 'MY SCHOOL Benipatti students and campus photo 9' },
+  { id: 10, thumb: '/gallery/thumbs/gallery-10.webp', full: '/gallery/gallery-10.webp', width: 400, height: 267, alt: 'MY SCHOOL Benipatti students and campus photo 10' },
+  { id: 11, thumb: '/gallery/thumbs/gallery-11.webp', full: '/gallery/gallery-11.webp', width: 400, height: 300, alt: 'MY SCHOOL Benipatti students and campus photo 11' },
+  { id: 12, thumb: '/gallery/thumbs/gallery-12.webp', full: '/gallery/gallery-12.webp', width: 400, height: 395, alt: 'MY SCHOOL Benipatti students and campus photo 12' },
+  { id: 13, thumb: '/gallery/thumbs/gallery-13.webp', full: '/gallery/gallery-13.webp', width: 400, height: 533, alt: 'MY SCHOOL Benipatti students and campus photo 13' },
+];
 
-    const images = [
-        { id: 1, src: '/galleryimg (1).jpeg', alt: 'Image 1' },
-        { id: 2, src: '/galleryimg (2).jpeg', alt: 'Image 2' },
-        { id: 3, src: '/galleryimg (3).jpeg', alt: 'Image 3' },
-        { id: 4, src: '/galleryimg (4).jpeg', alt: 'Image 4' },
-        { id: 6, src: '/galleryimg (6).jpeg', alt: 'Image 6' },
-        { id: 7, src: '/galleryimg (7).jpeg', alt: 'Image 7' },
-        { id: 8, src: '/galleryimg (8).jpeg', alt: 'Image 8' },
-        { id: 9, src: '/galleryimg (9).jpeg', alt: 'Image 9' },
-        { id: 10, src: '/galleryimg (10).jpeg', alt: 'Image 10' },
-        { id: 11, src: '/galleryimg (11).jpeg', alt: 'Image 11' },
-        { id: 12, src: '/galleryimg (12).jpeg', alt: 'Image 12' },
-        { id: 13, src: '/galleryimg (13).jpeg', alt: 'Image 13' },
-    ]
+const Gallery = ({ isPage = false, teaser = false }) => {
+  usePageMeta(
+    isPage
+      ? {
+          title: `Photo Gallery | ${site.name}`,
+          description: `Browse classroom, campus, and student activity photos from ${site.name}.`,
+        }
+      : {}
+  );
 
-    const displayedImages = showAll ? images : images.slice(0, 5)
-    return (
-        <div className='w-full px-4 md:px-8 py-12 md:py-16 space-y-8 md:space-y-12'>
-            <div className='w-full text-center'>
-                <h1 className='font-bold text-3xl md:text-4xl lg:text-5xl drop-shadow-xl/50'>Gallery</h1>
-            </div>
-            <div id="gallery" className="p-4 bg-gray-50">
-                <div className={`grid gap-4 max-w-4xl mx-auto grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5`}>
-                    {displayedImages.map((image) => {
-                        return (
-                            <div
-                                key={image.id}
-                                className="overflow-hidden rounded-lg aspect-square"
-                            >
-                                <img
-                                    src={image.src}
-                                    alt={image.alt}
-                                    loading="lazy"
-                                    className="w-full h-full object-cover shadow-md hover:shadow-lg transition-shadow duration-300"
-                                />
-                            </div>
-                        );
-                    })}
-                </div>
+  const displayedImages = teaser ? galleryImages.slice(0, 5) : galleryImages;
 
-                <div className="text-center mt-8">
-                    <button
-                        onClick={() => setShowAll(!showAll)}
-                        className="bg-[#E74C3C] hover:bg-red-600 text-white px-8 py-3 rounded-full font-medium transition-colors duration-300 shadow-lg hover:shadow-xl"
-                    >
-                        {showAll ? 'View Less' : 'View More'}
-                    </button>
-                </div>
-            </div>
+  return (
+    <Section id="gallery" bg="white">
+      <SectionHeading
+        as={isPage ? 'h1' : 'h2'}
+        eyebrow="School Life"
+        title="Campus & Activity Gallery"
+        subtitle="Moments from classrooms, celebrations, and everyday learning at MY SCHOOL Benipatti."
+      />
+
+      <div className="grid gap-4 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+        {displayedImages.map((image) => (
+          <div
+            key={image.id}
+            className="overflow-hidden rounded-[var(--radius-card)] aspect-square border border-border bg-surface shadow-[var(--shadow-card)]"
+          >
+            <img
+              src={image.thumb}
+              srcSet={`${image.thumb} 400w, ${image.full} 1200w`}
+              sizes="(max-width: 640px) 46vw, (max-width: 1024px) 24vw, 220px"
+              width={image.width}
+              height={image.height}
+              alt={image.alt}
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </div>
+        ))}
+      </div>
+
+      {teaser && (
+        <div className="text-center mt-8">
+          <Button variant="primary" size="lg" to="/gallery">
+            View Full Gallery
+          </Button>
         </div>
-    )
-}
+      )}
+    </Section>
+  );
+};
+
 export default Gallery;

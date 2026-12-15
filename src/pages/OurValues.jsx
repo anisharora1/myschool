@@ -1,92 +1,121 @@
-import React from 'react'
+import React from 'react';
+import Section from '../components/Section';
+import SectionHeading from '../components/SectionHeading';
 
-const OurValues = () => {
+const OurValues = ({ isPage = false }) => {
   const values = [
     {
-      title: "Art & Craft",
-      description: "Fostering creativity and imagination through hands-on artistic expression.",
-      image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=600&auto=format&fit=crop"
+      title: 'Art & Craft',
+      description: 'Fostering creativity and imagination through hands-on artistic expression.',
+      thumb: '/gallery/thumbs/gallery-01.webp',
+      full: '/gallery/gallery-01.webp',
+      width: 400,
+      height: 300,
+      alt: 'Students engaged in creative art and craft activities at MY SCHOOL Benipatti',
     },
     {
-      title: "Cultural Activities",
-      description: "Celebrating diversity and building awareness through varied cultural programs.",
-      image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=600&auto=format&fit=crop"
+      title: 'Cultural Activities',
+      description: 'Celebrating diversity and building confidence through varied cultural programs.',
+      thumb: '/gallery/thumbs/gallery-02.webp',
+      full: '/gallery/gallery-02.webp',
+      width: 400,
+      height: 225,
+      alt: 'Students participating in cultural celebrations at MY SCHOOL Benipatti',
     },
     {
-      title: "Sports Activities",
-      description: "Promoting physical fitness, teamwork, and sportsmanship on the field.",
-      image: "https://images.unsplash.com/photo-1515523110800-9415d13b84a8?q=80&w=600&auto=format&fit=crop"
+      title: 'Sports Activities',
+      description: 'Promoting physical fitness, teamwork, and sportsmanship on campus.',
+      thumb: '/gallery/thumbs/gallery-03.webp',
+      full: '/gallery/gallery-03.webp',
+      width: 400,
+      height: 711,
+      alt: 'Students participating in outdoor sports and games at MY SCHOOL Benipatti',
     },
     {
       title: "Child's Development",
-      description: "Focusing on holistic growth—cognitive, emotional, and social well-being.",
-      image: "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=600&auto=format&fit=crop"
+      description: 'Focusing on holistic growth—cognitive, emotional, and social well-being.',
+      thumb: '/gallery/thumbs/gallery-04.webp',
+      full: '/gallery/gallery-04.webp',
+      width: 400,
+      height: 225,
+      alt: 'Students smiling during holistic learning activities at MY SCHOOL Benipatti',
     },
     {
-      title: "Co-curricular Activities",
-      description: "Enhancing academic learning with diverse extracurricular engagements.",
-      image: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=600&auto=format&fit=crop"
+      title: 'Co-curricular Activities',
+      description: 'Enhancing academic learning with diverse extracurricular engagements.',
+      thumb: '/gallery/thumbs/gallery-06.webp',
+      full: '/gallery/gallery-06.webp',
+      width: 400,
+      height: 225,
+      alt: 'Students participating in co-curricular activities at MY SCHOOL Benipatti',
     },
     {
-      title: "Eco-friendly Environment",
-      description: "Instilling a sense of responsibility towards nature and sustainability.",
-      image: "https://images.unsplash.com/photo-1464983953574-0892a716854b?q=80&w=600&auto=format&fit=crop"
+      title: 'Eco-friendly Environment',
+      description: 'Instilling a sense of responsibility towards nature and our surroundings.',
+      thumb: '/gallery/thumbs/gallery-05.webp',
+      full: '/gallery/gallery-05.webp',
+      width: 400,
+      height: 225,
+      alt: 'Students dressed up for an environmental awareness activity at MY SCHOOL Benipatti',
     },
     {
-      title: "Super Talented Teachers",
-      description: "Guided by experienced, passionate, and highly skilled educators.",
-      image: "https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=600&auto=format&fit=crop"
+      title: 'Caring Teachers',
+      description: 'Guided by attentive, dedicated educators who support every learner.',
+      thumb: '/gallery/thumbs/gallery-08.webp',
+      full: '/gallery/gallery-08.webp',
+      width: 400,
+      height: 267,
+      alt: 'Teachers guiding students in classroom learning at MY SCHOOL Benipatti',
     },
     {
-      title: "High Quality Learning",
-      description: "Delivering an enriching curriculum that ensures academic excellence.",
-      image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=600&auto=format&fit=crop"
-    }
+      title: 'High Quality Learning',
+      description: 'Delivering an engaging English-medium curriculum with strong foundations.',
+      thumb: '/gallery/thumbs/gallery-09.webp',
+      full: '/gallery/gallery-09.webp',
+      width: 400,
+      height: 225,
+      alt: 'Classroom learning session at MY SCHOOL Benipatti',
+    },
   ];
 
   return (
-    <div id="values" className='w-full px-4 md:px-8 py-16 md:py-24 bg-white flex flex-col items-center'>
-      {/* Header Section */}
-      <div className='text-center max-w-3xl mx-auto mb-12 md:mb-16 space-y-4'>
-        <h2 className='text-[#E74C3C] font-bold tracking-wider uppercase text-sm md:text-base'>Why Choose Us</h2>
-        <h1 className='font-extrabold text-[#0E4DA4] text-3xl md:text-4xl lg:text-5xl'>
-          Our Core Values
-        </h1>
-        <p className='text-gray-600 md:text-lg leading-relaxed'>
-          We provide a nurturing, high-quality educational environment designed to help your child excel academically, socially, and personally.
-        </p>
-      </div>
+    <Section id="values" bg="white">
+      <SectionHeading
+        as={isPage ? 'h1' : 'h2'}
+        eyebrow="Why Choose Us"
+        title="Our Core Values"
+        subtitle="We provide a nurturing, high-quality educational environment designed to help your child excel academically, socially, and personally."
+      />
 
-      {/* Values Grid */}
-      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6 lg:gap-8 w-full max-w-7xl'>
-        {values.map((item, index) => (
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
+        {values.map((item) => (
           <div
-            key={index}
-            className='group relative h-64 md:h-72 lg:h-80 rounded-2xl overflow-hidden cursor-pointer shadow-md hover:shadow-2xl transition-all duration-300 border border-gray-200'
+            key={item.title}
+            className="group relative h-64 md:h-72 rounded-[var(--radius-card)] overflow-hidden shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-card-hover)] transition-all duration-300 border border-border"
           >
-            {/* Background Image */}
-            <div
-              className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-              style={{ backgroundImage: `url(${item.image})` }}
+            <img
+              src={item.thumb}
+              srcSet={`${item.thumb} 400w, ${item.full} 1200w`}
+              sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 290px"
+              width={item.width}
+              height={item.height}
+              alt={item.alt}
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
-
-            {/* Gradient Overlay for Text Readability */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#04162F] via-[#04162F]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300" />
-
-            {/* Content Container */}
-            <div className="absolute inset-0 flex flex-col justify-end p-5 md:p-6 text-left">
-              <h3 className="text-xl md:text-2xl font-bold text-white mb-2 group-hover:text-[#FFBB12] transition-colors duration-300 drop-shadow-md">
+            <div className="absolute inset-0 bg-gradient-to-t from-teal-deep via-teal-deep/70 to-transparent opacity-90 transition-opacity duration-300" />
+            <div className="absolute inset-0 flex flex-col justify-end p-5 text-left">
+              <h3 className="font-heading text-xl font-bold text-white mb-1.5 group-hover:text-gold-text transition-colors duration-200">
                 {item.title}
               </h3>
-              <p className="text-gray-200 text-sm md:text-base leading-relaxed">
-                {item.description}
-              </p>
+              <p className="text-white/95 text-sm leading-relaxed">{item.description}</p>
             </div>
           </div>
         ))}
       </div>
-    </div>
-  )
-}
+    </Section>
+  );
+};
 
-export default OurValues
+export default OurValues;

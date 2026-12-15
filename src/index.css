@@ -1,1 +1,75 @@
 @import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-teal: #036370;
+  --color-teal-dark: #024953;
+  --color-teal-deep: #01363e;
+  --color-teal-soft: #e6f3f5;
+
+  --color-gold: #ffbb12;
+  --color-gold-dark: #d99b00;
+  --color-gold-soft: #fff6db;
+  --color-gold-text: #ffd55a;
+
+  --color-cta: #e74c3c;
+  --color-cta-hover: #c0392b;
+  --color-cta-soft: #fdecea;
+
+  /* Neutrals */
+  --color-ink: #17252a;
+  --color-muted: #4b5e65;
+  --color-surface: #f7fafb;
+  --color-border: #dce7ea;
+
+  /* Typography */
+  --font-heading: "Nunito", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-card: 1.25rem;
+  --radius-button: 9999px;
+  --radius-input: 0.75rem;
+
+  /* Shadows */
+  --shadow-card: 0 6px 24px -6px rgba(3, 99, 112, 0.12), 0 2px 8px -2px rgba(23, 37, 42, 0.06);
+  --shadow-card-hover: 0 14px 32px -8px rgba(3, 99, 112, 0.2), 0 4px 12px -2px rgba(23, 37, 42, 0.08);
+  --shadow-nav: 0 4px 20px -4px rgba(1, 54, 62, 0.25);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

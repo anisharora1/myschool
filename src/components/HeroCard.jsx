@@ -1,56 +1,91 @@
-import React from 'react'
-import { FaUsers } from "react-icons/fa";
-import img1 from '../assets/myschoolstud1.jpeg';
-import img2 from '../assets/myschoolstud2.jpeg';
-import img3 from '../assets/myschoolstud3.jpeg';
-import img4 from '../assets/myschoolstud4.jpeg';
+import React from 'react';
+import { FaGraduationCap } from 'react-icons/fa';
+import img1_400 from '../assets/myschoolstud1-400.webp';
+import img1_800 from '../assets/myschoolstud1-800.webp';
+import img2_400 from '../assets/myschoolstud2-400.webp';
+import img2_800 from '../assets/myschoolstud2-800.webp';
+import img3_400 from '../assets/myschoolstud3-400.webp';
+import img3_800 from '../assets/myschoolstud3-800.webp';
+import img4_400 from '../assets/myschoolstud4-400.webp';
+import img4_800 from '../assets/myschoolstud4-800.webp';
+import Button from './Button';
+import { site } from '../data/site';
 
 const HeroCard = () => {
-  const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId)
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
-    }
-  }
-  const handleLinkClick = (sectionId) => {
-    scrollToSection(sectionId)
-  }
+  const photos = [
+    {
+      src: img3_400,
+      src800: img3_800,
+      width: 400,
+      height: 358,
+      alt: 'Students participating in classroom activities at MY SCHOOL Benipatti',
+    },
+    {
+      src: img2_400,
+      src800: img2_800,
+      width: 400,
+      height: 533,
+      alt: 'Young learners smiling together at MY SCHOOL Benipatti',
+    },
+    {
+      src: img1_400,
+      src800: img1_800,
+      width: 400,
+      height: 533,
+      alt: 'Students learning together at MY SCHOOL Benipatti',
+    },
+    {
+      src: img4_400,
+      src800: img4_800,
+      width: 400,
+      height: 300,
+      alt: 'Students engaged in school activities at MY SCHOOL Benipatti',
+    },
+  ];
+
   return (
-    <div className="relative w-full max-w-5xl mx-auto flex items-center justify-center p-2 sm:p-4">
-
-      {/* 4 Boxes Grid - Positioned first so the yellow box can overlap */}
-      <div className="grid grid-cols-2 gap-2 sm:gap-4 md:gap-5 lg:gap-6 xl:gap-8">
-        {/* Top Left - Square */}
-        <div className="w-32 h-32 sm:w-44 sm:h-44 md:w-48 md:h-48 lg:w-52 lg:h-52 xl:w-56 xl:h-56 2xl:w-60 2xl:h-60 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(${img3})` }}>
-        </div>
-
-        {/* Top Right - Rectangle */}
-        <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(${img2})` }}>
-        </div>
-
-        {/* Bottom Left - Rectangle */}
-        <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(${img1})` }}>
-        </div>
-
-        {/* Bottom Right - Rectangle */}
-        <div className="w-32 h-36 sm:w-44 sm:h-48 md:w-48 md:h-52 lg:w-52 lg:h-56 xl:w-56 xl:h-60 2xl:w-60 2xl:h-64 bg-cover bg-center rounded-lg md:rounded-xl shadow-lg border border-gray-300"
-          style={{ backgroundImage: `url(${img4})` }}>
-        </div>
+    <div className="relative w-full max-w-xl mx-auto flex items-center justify-center p-2 sm:p-4">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 md:gap-5 w-full">
+        {photos.map((photo, index) => (
+          <div
+            key={index}
+            className="h-36 sm:h-44 md:h-48 lg:h-52 overflow-hidden rounded-[var(--radius-card)] shadow-[var(--shadow-card)] border-2 border-border bg-surface"
+          >
+            <img
+              src={photo.src}
+              srcSet={`${photo.src} 400w, ${photo.src800} 800w`}
+              sizes="(max-width: 640px) 44vw, 250px"
+              width={photo.width}
+              height={photo.height}
+              alt={photo.alt}
+              fetchPriority={index === 0 ? 'high' : undefined}
+              decoding="async"
+              className="w-full h-full object-cover"
+            />
+          </div>
+        ))}
       </div>
 
-      {/* Yellow Stats Box - Overlapping the top images */}
-      <div className="absolute left-1/2 transform -translate-x-1/2 w-28 h-36 sm:w-36 sm:h-44 md:w-40 md:h-48 lg:w-44 lg:h-52 xl:w-48 xl:h-56 2xl:w-52 2xl:h-60 bg-[#FFBB12] flex flex-col items-center justify-center rounded-[20px] drop-shadow-xl/50 z-10">
-        <FaUsers className='text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl text-[#0E4DA4]' />
-        <h3 className='text-[#1BB55C] font-bold tracking-[0.5px] text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl 2xl:text-4xl mt-1'>2468</h3>
-        <p className='font-normal tracking-[0.5px] text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl text-center px-1 sm:px-2 text-gray-700'>Total students</p>
-        <button className='bg-[#0E4DA4] flex rounded-[60px] text-white p-1.5 sm:p-2 tracking-[0.5px] text-xs sm:text-sm md:text-base text-center items-center mt-1 sm:mt-2 md:mt-3 inset-shadow-sm hover:bg-blue-600 transition-colors duration-300 cursor-pointer' onClick={() => handleLinkClick('contact-form')}>Get started</button>
+      {/* Center School Badge */}
+      <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-36 sm:w-44 bg-gold border-4 border-white flex flex-col items-center justify-center rounded-[var(--radius-card)] px-3 py-4 shadow-[var(--shadow-card-hover)] z-10 text-center">
+        <FaGraduationCap className="text-2xl sm:text-3xl text-teal-deep" aria-hidden="true" />
+        <p className="font-heading text-teal-deep font-extrabold text-sm sm:text-base mt-1 leading-tight">
+          {site.shortName}
+        </p>
+        <p className="font-semibold text-xs text-teal-deep mt-0.5">
+          {site.address.city}, {site.address.state}
+        </p>
+        <Button
+          variant="secondary"
+          size="sm"
+          to="/contact"
+          className="mt-2.5 text-xs px-3 py-1.5 min-h-[36px]"
+        >
+          Enquire Now
+        </Button>
       </div>
-
     </div>
-  )
-}
+  );
+};
 
-export default HeroCard
+export default HeroCard;
