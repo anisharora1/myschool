@@ -33,7 +33,9 @@ const HomePage = () => {
       <AdmissionSteps bg="surface" />
       <FaqAccordion bg="white" />
       <VisitUs bg="surface" />
-      <ContactCta />
+      <div id="contact-form">
+        <ContactCta />
+      </div>
     </>
   );
 };

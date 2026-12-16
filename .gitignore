@@ -27,3 +27,5 @@ photos-raw/
 *.njsproj
 *.sln
 *.sw?
+
+# Original, unoptimized event photos (large). Optimized copies live in public/events/

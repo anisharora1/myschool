@@ -1,44 +1,69 @@
-import React from 'react';
-import { FaFlask, FaCalendarAlt, FaMapMarkerAlt } from 'react-icons/fa';
-import Section from './Section';
-import Button from './Button';
-import { scienceExhibition2026 } from '../data/events/scienceExhibition2026';
+import { Link } from 'react-router-dom'
+import { photos } from '../data/events/scienceExhibition2026'
 
-const ExhibitionBanner = () => {
+// Homepage teaser for the Science Exhibition 2026 page.
+const pick = (slug) => photos.find((p) => p.slug === slug)
+
+export default function ExhibitionBanner() {
+  const big = pick('courtyard-red-carpet')
+  const small = [pick('water-cycle-model'), pick('prize-winner-medal')].filter(Boolean)
+  if (!big) return null
+
   return (
-    <Section id="science-exhibition-banner" bg="teal">
-      <div className="rounded-[var(--radius-card)] bg-teal-deep/70 border border-gold/40 p-6 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-8">
-        <div className="space-y-4 text-center lg:text-left max-w-2xl">
-          <span className="inline-flex items-center gap-2 rounded-full bg-gold px-4 py-1 text-xs sm:text-sm font-heading font-extrabold uppercase tracking-wider text-teal-deep">
-            <FaFlask aria-hidden="true" />
-            <span>{scienceExhibition2026.eyebrow}</span>
+    <section
+      id="science-exhibition"
+      className="w-full overflow-hidden bg-gradient-to-br from-[#04162F] via-[#0E4DA4] to-[#036370] px-4 py-16 md:px-8 md:py-24"
+    >
+      <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2">
+        <div className="text-center lg:text-left">
+          <span className="inline-block rounded-full bg-[#FFBB12] px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#04162F] md:text-sm">
+            New: event highlights
           </span>
-          <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-4xl text-white">
-            {scienceExhibition2026.title}
+          <h2 className="mt-4 text-3xl font-extrabold leading-tight text-white md:text-5xl">
+            Science Exhibition 2026
           </h2>
-          <p className="text-white/90 text-sm sm:text-base leading-relaxed">
-            {scienceExhibition2026.intro}
+          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-gray-100 md:text-lg lg:mx-0">
+            See our students' working models, proud prize winners and the best moments of the day.
           </p>
-          <div className="flex flex-wrap justify-center lg:justify-start gap-4 text-xs sm:text-sm text-gold-text font-semibold pt-1">
-            <span className="inline-flex items-center gap-1.5">
-              <FaCalendarAlt aria-hidden="true" />
-              <span>Date: {scienceExhibition2026.date}</span>
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <FaMapMarkerAlt aria-hidden="true" />
-              <span>{scienceExhibition2026.venue}</span>
-            </span>
-          </div>
+          <Link
+            to="/science-exhibition-2026"
+            className="mt-8 inline-flex items-center justify-center rounded-full bg-[#E74C3C] px-8 py-3 text-lg font-semibold text-white shadow-lg hover:bg-red-600"
+          >
+            See photos and video
+          </Link>
         </div>
 
-        <div className="shrink-0 flex flex-col sm:flex-row gap-3">
-          <Button variant="accent" size="lg" to="/science-exhibition-2026">
-            Explore Event &amp; Gallery
-          </Button>
+        <div className="grid grid-cols-3 gap-3 md:gap-4">
+          <img
+            src={big.thumb}
+            alt={big.alt}
+            width={big.w}
+            height={big.h}
+            loading="lazy"
+            decoding="async"
+            className="col-span-3 h-48 w-full rounded-2xl object-cover shadow-xl md:h-64"
+          />
+          {small.map((p) => (
+            <img
+              key={p.slug}
+              src={p.thumb}
+              alt={p.alt}
+              width={p.w}
+              height={p.h}
+              loading="lazy"
+              decoding="async"
+              className="col-span-1 h-36 w-full rounded-2xl object-cover shadow-xl md:h-48"
+            />
+          ))}
+          <Link
+            to="/science-exhibition-2026"
+            className="col-span-1 flex h-36 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-white/60 text-center text-sm font-semibold text-white hover:bg-white/10 md:h-48 md:text-base"
+          >
+            <span className="text-3xl md:text-4xl" aria-hidden="true">+{photos.length - 3}</span>
+            more photos
+          </Link>
         </div>
       </div>
-    </Section>
-  );
-};
-
-export default ExhibitionBanner;
+    </section>
+  )
+}

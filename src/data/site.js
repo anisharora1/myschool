@@ -21,11 +21,11 @@ export const site = {
     country: 'India',
     full: 'Sansari Pokhar, Benipatti, Bihar 847223',
   },
-  hours: TODO_CONFIRM,
+  hours: "09:00 AM to 05:00 PM",
   social: {
     facebook: 'https://www.facebook.com/share/19i2VKmiWh/',
     // Previous link pointed to a personal account (pankajjha.kyc); confirm the school's own Instagram URL.
-    instagram: TODO_CONFIRM,
+    instagram: 'https://www.instagram.com/myschoolbenipatti/',
     youtube: 'https://youtube.com/@myschoolbenipatti-c9z',
   },
   stats: {
@@ -35,7 +35,7 @@ export const site = {
     positiveReviews: TODO_CONFIRM,
   },
   admissions: {
-    academicYear: '2026-2027',
+    academicYear: '2027-2028',
     grades: 'Pre-Nursery to Class 8',
     feeStructure: TODO_CONFIRM,
     importantDates: TODO_CONFIRM,

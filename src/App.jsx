@@ -7,7 +7,7 @@ const HomePage = lazy(() => import('./pages/HomePage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const AcademicsPage = lazy(() => import('./pages/AcademicsPage'));
 const Admissions = lazy(() => import('./pages/Admissions'));
-const ScienceExhibition2026 = lazy(() => import('./pages/ScienceExhibition2026'));
+const ScienceExhibition = lazy(() => import('./pages/ScienceExhibition'));
 const Gallery = lazy(() => import('./pages/Gallery'));
 const ContactForm = lazy(() => import('./pages/ContactForm'));
 const NotFound = lazy(() => import('./pages/NotFound'));
@@ -39,7 +39,7 @@ const router = createBrowserRouter([
       { path: '/about', element: withSuspense(AboutPage) },
       { path: '/academics', element: withSuspense(AcademicsPage) },
       { path: '/admissions', element: withSuspense(Admissions) },
-      { path: '/science-exhibition-2026', element: withSuspense(ScienceExhibition2026) },
+      { path: '/science-exhibition-2026', element: withSuspense(ScienceExhibition) },
       { path: '/gallery', element: withSuspense(Gallery, { isPage: true }) },
       { path: '/contact', element: withSuspense(ContactForm, { isPage: true }) },
       { path: '*', element: withSuspense(NotFound) },

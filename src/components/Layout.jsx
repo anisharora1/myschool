@@ -1,18 +1,14 @@
-import React, { useEffect } from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
+import React from 'react';
+import { Outlet } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import MobileActionBar from './MobileActionBar';
+import ScrollToHash from './ScrollToHash';
 
 const Layout = () => {
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
-
   return (
     <div className="min-h-screen flex flex-col bg-white text-ink">
+      <ScrollToHash />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-full focus:bg-gold focus:px-5 focus:py-3 focus:font-heading focus:font-bold focus:text-teal-deep focus:shadow-lg"
