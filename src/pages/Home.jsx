@@ -1,48 +1,56 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
-import HeroCard from '../components/HeroCard'
+import React from 'react';
+import HeroCard from '../components/HeroCard';
+import Section from '../components/Section';
+import Button from '../components/Button';
+import { FaPhoneAlt, FaWhatsapp } from 'react-icons/fa';
+import { site } from '../data/site';
 
 const Home = () => {
-
-  const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId)
-    if (element) {
-      element.scrollIntoView({ 
-        behavior: 'smooth',
-        block: 'start'
-      })
-    }
-  }
-
-  const handleLinkClick = (sectionId) => {
-    scrollToSection(sectionId)
-  }
+  const whatsappUrl = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
+    site.whatsappDefaultMessage
+  )}`;
 
   return (
-    <div id="home" className='flex flex-col lg:flex-row min-h-screen pt-16 md:pt-20'>
-      <div className='flex flex-col lg:h-screen items-center justify-center px-4 md:px-8 lg:px-12 py-8 lg:py-0'> 
-        
-          <div className='text-center lg:text-left w-full max-w-2xl lg:w-[488px] mb-6 lg:mb-8'>
-               <h1 className='font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-[#04162F] tracking-wide leading-tight drop-shadow-xl/30'>A Brighter Future For your kids</h1>
+    <Section id="home" bg="white" className="py-10 sm:py-14 lg:py-16">
+      <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
+        <div className="w-full lg:w-1/2 flex flex-col items-center lg:items-start text-center lg:text-left space-y-5">
+          <span className="inline-flex items-center gap-2 rounded-full bg-gold px-4 py-1.5 text-xs sm:text-sm font-heading font-extrabold uppercase tracking-wider text-teal-deep shadow-sm">
+            Admissions Open {site.admissions.academicYear}
+          </span>
+
+          <h1 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl xl:text-6xl text-teal-deep leading-tight">
+            Pre-Nursery to Class 8 &middot;{' '}
+            <span className="text-teal underline decoration-gold decoration-4 underline-offset-4">
+              English Medium
+            </span>
+          </h1>
+
+          <p className="text-muted text-base sm:text-lg md:text-xl leading-relaxed max-w-xl">
+            <span className="font-heading font-bold text-teal-deep">{site.name}</span> &mdash;{' '}
+            {site.tagline}
+          </p>
+
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start gap-3 sm:gap-4 w-full sm:w-auto pt-2">
+            <Button variant="primary" size="lg" to="/admissions" className="w-full sm:w-auto">
+              Apply for Admission
+            </Button>
+            <Button variant="accent" size="lg" href={whatsappUrl} target="_blank" className="w-full sm:w-auto">
+              <FaWhatsapp className="text-xl" aria-hidden="true" />
+              <span>WhatsApp Us</span>
+            </Button>
+            <Button variant="outline" size="lg" href={`tel:${site.phone}`} className="w-full sm:w-auto">
+              <FaPhoneAlt className="text-sm" aria-hidden="true" />
+              <span>Call Office</span>
+            </Button>
           </div>
-         
-          <div className='w-full max-w-lg lg:w-[420px] mb-8 lg:mb-10'>
-            <p className='text-gray-500 text-base md:text-lg lg:text-xl text-center lg:text-left leading-relaxed drop-shadow-gray-500'>We offer high quality Daycare Services for your kids, contact us or visit us today for more information</p>
-          </div>
-          
-          <div className='flex flex-col sm:flex-row justify-center gap-4 lg:gap-6 w-full max-w-md lg:max-w-none'>
-            <Link to={'/#contact-form'} onClick={()=>handleLinkClick('contact-form')}><button className='bg-[#E74C3C] w-full sm:w-[183px] h-[50px] md:h-[60px] flex rounded-[60px] text-white p-2 tracking-[0.5px] text-base md:text-lg items-center justify-center inset-shadow-sm hover:bg-red-600 transition-colors duration-300 cursor-pointer'>Get started</button></Link>
-            <Link to="/#values" onClick={() => handleLinkClick('values')}> <button className='flex text-[#04162F] w-full sm:w-[183px] h-[50px] md:h-[60px] outline-dashed outline-gray-800 rounded-[60px] p-2 tracking-[0.5px] text-base md:text-lg justify-center items-center hover:bg-blue-500 hover:text-white transition-all duration-300 cursor-pointer'>Why us?</button></Link>
-          </div>
-       
-      </div>
-      <div className='flex-1 flex items-center justify-center px-4 md:px-8 lg:px-12 py-8 lg:py-0 min-h-[500px] lg:min-h-0'>
-        <div className='w-full h-full flex items-center justify-center'>
-          <HeroCard/>
+        </div>
+
+        <div className="w-full lg:w-1/2 flex items-center justify-center">
+          <HeroCard />
         </div>
       </div>
-    </div>
-  )
-}
+    </Section>
+  );
+};
 
-export default Home
+export default Home;
